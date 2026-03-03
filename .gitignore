@@ -1,0 +1,76 @@
+#######################################
+# SPRING BOOT (MAVEN) - BACKEND
+#######################################
+
+# Maven build folder
+/target/
+
+# Maven wrapper (optional - usually keep this)
+#.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+
+# Spring Boot packaged files
+*.jar
+*.war
+
+#######################################
+# REACT / NODE - FRONTEND
+#######################################
+
+# Node dependencies
+frontend/node_modules/
+
+# React build output
+frontend/build/
+frontend/dist/
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Coverage
+frontend/coverage/
+
+#######################################
+# SECURITY (VERY IMPORTANT)
+#######################################
+
+# Hide local config with secrets
+src/main/resources/application.properties
+
+#######################################
+# IDE FILES
+#######################################
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Eclipse / STS
+.project
+.classpath
+.settings/
+.springBeans
+.sts4-cache
+
+#######################################
+# OS FILES
+#######################################
+
+.DS_Store
+Thumbs.db
